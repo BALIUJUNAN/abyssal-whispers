@@ -10,7 +10,7 @@ _Abyssal Whispers: Shadow of Voxchester_
 [![Code License](https://img.shields.io/badge/Code-MIT-green.svg)](LICENSE)
 [![Assets / Content License](https://img.shields.io/badge/Assets%20%2F%20Content-CC%20BY--NC--ND%204.0-blue.svg)](LICENSE-ASSETS.md)
 ![Platform](<https://img.shields.io/badge/platform-Browser%20%7C%20Windows%20(NSIS)-lightgrey>)
-![Version](https://img.shields.io/badge/version-0.9.8-orange)
+![Version](https://img.shields.io/badge/version-1.0.0-orange)
 
 [在线版发布地址](https://baliujunan.github.io/abyssal-whispers/) · [快速开始](#快速开始) · [项目状态](#项目状态) · [许可证](#许可证)
 
@@ -26,11 +26,11 @@ _Abyssal Whispers: Shadow of Voxchester_
 
 ## 项目状态
 
-下列数字来自当前 `v0.9.8` 工作区中的文件、配置或项目检查器，不代表用户量、下载量或生产采用情况。
+下列数字来自 v0.9.8 稳定化基线的文件、配置或项目检查器；1.0.0 候选仅更新版本与文档，实际测试结果以本次 CI 为准，不代表用户量、下载量或生产采用情况。
 
 | 项目        | 当前可验证状态                                                                                                         |
 | ----------- | ---------------------------------------------------------------------------------------------------------------------- |
-| 版本        | `0.9.8`（`package.json`、Tauri 配置和最近标签一致）                                                                    |
+| 版本        | `1.0.0`（npm、Tauri 与 Rust 版本配置及锁文件一致）                                                                    |
 | 事件注册表  | 917 个注册项；由 `npm run analyze:events -- --section coverage` 报告，包含基础事件、扩展事件、行为结局和元事件等类别   |
 | 基础数据    | 20 个基础事件、8 个 NPC、9 个区域、79 个物品；由 `npm run lint:schema` 校验                                            |
 | 图片        | 213 张受 Git 跟踪的 WebP：`assets/webp/` 141 张，`assets/webp_ending/` 72 张                                           |
